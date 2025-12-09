@@ -3,7 +3,7 @@ import matplotlib.pyplot as plt
 from matplotlib.backends.backend_tkagg import FigureCanvasTkAgg
 from PIL import Image, ImageDraw
 from typing import Dict
-from .controller import TimerController
+from app.core.controller import TimerController
 
 
 class StatsFrame(ctk.CTkFrame):

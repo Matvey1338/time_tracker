@@ -1,8 +1,8 @@
 import sqlite3
 from datetime import datetime, date
 from typing import List, Dict
-from .config import DB_PATH
-from .models import TimeEntry
+from app.config import DB_PATH
+from app.data.models import TimeEntry
 
 
 class DatabaseHandler:

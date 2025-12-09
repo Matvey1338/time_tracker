@@ -1,5 +1,5 @@
 import customtkinter as ctk
-from .controller import TimerController
+from app.core.controller import TimerController
 
 
 class TimerFrame(ctk.CTkFrame):

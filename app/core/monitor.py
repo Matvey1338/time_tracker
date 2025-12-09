@@ -3,7 +3,7 @@ import threading
 import ctypes
 import psutil
 from typing import Optional
-from .database import DatabaseHandler
+from app.data.database import DatabaseHandler
 
 
 class AppMonitor:

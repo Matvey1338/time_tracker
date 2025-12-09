@@ -3,11 +3,11 @@ import threading
 import pystray
 from PIL import Image, ImageDraw
 
-from .controller import TimerController
-from .config import APP_TITLE, APP_SIZE, THEME, APPEARANCE_MODE
+from app.core.controller import TimerController
+from app.config import APP_TITLE, THEME, APPEARANCE_MODE
 # Импортируем наши новые компоненты
-from .view_timer import TimerFrame
-from .view_stats import StatsFrame
+from app.ui.tabs.view_timer import TimerFrame
+from app.ui.tabs.view_stats import StatsFrame
 
 ctk.set_appearance_mode(APPEARANCE_MODE)
 ctk.set_default_color_theme(THEME)

@@ -1,8 +1,8 @@
 from datetime import datetime
 from typing import Optional, Dict
-from .models import TimeEntry
-from .database import DatabaseHandler
-from .monitor import AppMonitor
+from app.data.models import TimeEntry
+from app.data.database import DatabaseHandler
+from app.core.monitor import AppMonitor
 
 
 class TimerController:
